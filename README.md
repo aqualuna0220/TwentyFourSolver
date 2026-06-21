@@ -96,7 +96,7 @@ solve(nums):
 
 ```bash
 # 克隆仓库
-git clone https://github.com/Aqualuna0220/TwentyFourSolver.git
+git clone https://github.com/aqualuna0220/TwentyFourSolver.git
 cd TwentyFourSolver
 
 # 运行核心求解器（展示求解能力）

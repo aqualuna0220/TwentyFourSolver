@@ -3,7 +3,7 @@
 > **选题：** 24点算法求解器 + 挑战模式  
 > **作者：** 陈甄  
 > **学号：** 2500010701  
-> **GitHub：** https://github.com/Aqualuna0220/TwentyFourSolver  
+> **GitHub：** https://github.com/aqualuna0220/TwentyFourSolver  
 > **日期：** 2026年6月
 
 ---
@@ -109,9 +109,19 @@ $ python3 src/solver.py
    评级：🏆 大师级
 ```
 
-### 4.3 GUI 界面（截图）
+### 4.3 GUI 界面
 
-*（在此插入 GUI 截图）*
+**主界面：**
+
+![GUI主界面](../screenshots/gui_main.png)
+
+**答题正确反馈：**
+
+![答题成功](../screenshots/gui_success.jpg)
+
+**查看全部解：**
+
+![全部解弹窗](../screenshots/gui_solve.png)
 
 ---
 
